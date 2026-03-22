@@ -24,11 +24,15 @@ export default function GoalCard(props: Props) {
   }
 
   const asLocaleDateString = (date: Date) => new Date(date).toLocaleDateString()
+  
+  const Icon = styled.h1`
+  font-size: 5.5rem;`
 
   return (
     <Container key={goal.id} onClick={onClick}>
       <TargetAmount>${goal.targetAmount}</TargetAmount>
       <TargetDate>{asLocaleDateString(goal.targetDate)}</TargetDate>
+      <Icon>{goal.icon}</Icon>
     </Container>
   )
 }
